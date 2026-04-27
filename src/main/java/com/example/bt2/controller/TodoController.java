@@ -1,4 +1,4 @@
-package ra.edu.controller;
+package com.example.bt2.controller;
 
 import com.example.bt2.entity.Todo;
 import com.example.bt2.service.TodoService;
